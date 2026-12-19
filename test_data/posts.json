@@ -1,0 +1,26 @@
+[
+    {
+        "post_id": 1,
+        "expected_status": 200
+    },
+    {
+        "post_id": 5,
+        "expected_status": 200
+    },
+    {
+        "post_id": 10,
+        "expected_status": 200
+    },
+    {
+        "post_id": 100,
+        "expected_status": 200
+    },
+    {
+        "post_id": 101,
+        "expected_status": 404
+    },
+    {
+        "post_id": 99999,
+        "expected_status": 404
+    }
+]

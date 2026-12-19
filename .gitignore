@@ -1,4 +1,20 @@
-# Byte-compiled / optimized / DLL files
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated test reports and logs
+reports/
+logs/
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
